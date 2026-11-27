@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<modification>
+  <name>NORDIC Theme</name>
+  <code>nordic_theme</code>
+  <version>1.0.0</version>
+  <author>NORDIC</author>
+  <link></link>
+
+  <file path="catalog/controller/common/header.php">
+    <operation>
+      <search><![CDATA[$data['name'] = $this->config->get('config_name');]]></search>
+      <add position="after"><![CDATA[
+        // NORDIC Theme settings
+        if ($this->config->get('config_theme') == 'nordic' || $this->config->get('theme_nordic_status')) {
+            $data['theme_nordic_phone'] = $this->config->get('theme_nordic_phone');
+            $data['theme_nordic_schedule'] = $this->config->get('theme_nordic_schedule');
+            $data['theme_nordic_promo'] = $this->config->get('theme_nordic_promo');
+            $data['theme_nordic_city'] = $this->config->get('theme_nordic_city');
+            $data['theme_nordic_header_phone'] = $this->config->get('theme_nordic_header_phone');
+            $data['theme_nordic_city_status'] = $this->config->get('theme_nordic_city_status');
+        }
+      ]]></add>
+    </operation>
+  </file>
+</modification>
