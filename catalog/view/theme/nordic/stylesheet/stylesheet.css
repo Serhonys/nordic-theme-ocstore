@@ -1,0 +1,15 @@
+/* NORDIC Theme CSS — замените классы под ваш дизайн */
+
+body {
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+  background: #f7f9fc;
+  color: #1a1a1a;
+}
+
+.nordic-header {
+  background: #0f172a;
+  color: #fff;
+  padding: 0.75rem 0;
+}
+
+/* Добавляйте стили после ревизии вашего хедера */
